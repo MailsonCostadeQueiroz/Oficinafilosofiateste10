@@ -1,0 +1,16 @@
+{
+  "query": "DELETE FROM students WHERE studentEmail = 'lh.polidorio@gmail.com'; UPDATE users SET role = 'professor' WHERE email = 'lh.polidorio@gmail.com'; SELECT id, email, name, role FROM users WHERE email = 'lh.polidorio@gmail.com';",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 4PZbLnuBxyWv2aW.root --database bqgtFsXLH77kVoCKmREdQf --execute DELETE FROM students WHERE studentEmail = 'lh.polidorio@gmail.com'; UPDATE users SET role = 'professor' WHERE email = 'lh.polidorio@gmail.com'; SELECT id, email, name, role FROM users WHERE email = 'lh.polidorio@gmail.com';",
+  "rows": [
+    {
+      "id": "360129",
+      "email": "lh.polidorio@gmail.com",
+      "name": "Lucas Polidorio",
+      "role": "professor"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\temail\tname\trole\n360129\tlh.polidorio@gmail.com\tLucas Polidorio\tprofessor\n",
+  "stderr": "",
+  "execution_time_ms": 491
+}

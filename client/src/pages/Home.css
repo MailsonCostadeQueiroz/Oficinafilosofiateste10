@@ -1,0 +1,119 @@
+/* Mosaico de Imagens */
+.mosaic-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.mosaic-item {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.mosaic-item:hover {
+  transform: scale(1.05) rotate(2deg);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+.mosaic-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.mosaic-item:hover img {
+  transform: scale(1.1);
+}
+
+/* Animações de Tecnologia */
+.tech-animation-container {
+  position: relative;
+  height: 300px;
+  background: linear-gradient(135deg, rgba(59, 130, 246, 0.1), rgba(99, 102, 241, 0.1));
+  border-radius: 16px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tech-element {
+  position: absolute;
+  font-size: 48px;
+  animation: float 6s ease-in-out infinite;
+}
+
+.tech-element-1 {
+  left: 10%;
+  top: 20%;
+  animation-delay: 0s;
+}
+
+.tech-element-2 {
+  right: 15%;
+  top: 30%;
+  animation-delay: 1s;
+}
+
+.tech-element-3 {
+  left: 50%;
+  top: 10%;
+  animation-delay: 2s;
+}
+
+.tech-element-4 {
+  right: 20%;
+  bottom: 20%;
+  animation-delay: 3s;
+}
+
+.tech-element-5 {
+  left: 15%;
+  bottom: 25%;
+  animation-delay: 4s;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+    opacity: 0.7;
+  }
+  50% {
+    transform: translateY(-30px) rotate(10deg);
+    opacity: 1;
+  }
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .mosaic-container {
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+    gap: 12px;
+  }
+
+  .tech-element {
+    font-size: 36px;
+  }
+
+  .tech-animation-container {
+    height: 200px;
+  }
+}
+
+@media (max-width: 480px) {
+  .mosaic-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .tech-element {
+    font-size: 28px;
+  }
+}

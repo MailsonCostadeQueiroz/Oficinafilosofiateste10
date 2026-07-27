@@ -1,0 +1,55 @@
+{
+  "query": "SELECT sr.id, sr.studentId, sr.moment, sr.responseText, s.studentName, s.studentEmail FROM studentResponses sr JOIN students s ON sr.studentId = s.id LIMIT 10;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 4PZbLnuBxyWv2aW.root --database bqgtFsXLH77kVoCKmREdQf --execute SELECT sr.id, sr.studentId, sr.moment, sr.responseText, s.studentName, s.studentEmail FROM studentResponses sr JOIN students s ON sr.studentId = s.id LIMIT 10;",
+  "rows": [
+    {
+      "id": "330001",
+      "studentId": "240002",
+      "moment": "1",
+      "responseText": "{\"palavras\":[\"luta\",\"amor\",\"saber\"],\"mentiRealizado\":true}",
+      "studentName": "Lucas Henrique Santos Polidorio",
+      "studentEmail": "lucas.polidorio@edu.mt.gov.br"
+    },
+    {
+      "id": "330002",
+      "studentId": "240002",
+      "moment": "2",
+      "responseText": "{\"pergunta1\":\"hahaha\",\"pergunta2\":\"heheheh\",\"pergunta3\":\"heheheh\",\"pergunta4\":\"hehehehe\"}",
+      "studentName": "Lucas Henrique Santos Polidorio",
+      "studentEmail": "lucas.polidorio@edu.mt.gov.br"
+    },
+    {
+      "id": "330003",
+      "studentId": "240001",
+      "moment": "1",
+      "responseText": "{\"palavras\":[\"Bom\",\"variável\",\"adaptável\"],\"mentiRealizado\":true}",
+      "studentName": "Mailson Costa de Queiroz",
+      "studentEmail": "mailson.queiroz@sou.ufac.br"
+    },
+    {
+      "id": "330006",
+      "studentId": "240001",
+      "moment": "2",
+      "responseText": "{\"pergunta1\":\"Aliada\",\"pergunta2\":\"Controlo\",\"pergunta3\":\"Aproxima\",\"pergunta4\":\"Sim, muita.\"}",
+      "studentName": "Mailson Costa de Queiroz",
+      "studentEmail": "mailson.queiroz@sou.ufac.br"
+    }
+  ],
+  "messages": [
+    "330004\t240002\t3\tConsiderações sobre o autor: ok",
+    "Considerações sobre o livro: ok\tLucas Henrique Santos Polidorio\tlucas.polidorio@edu.mt.gov.br",
+    "330005\t240002\t3\tConsiderações sobre o autor: otimo",
+    "Considerações sobre o livro: lega´l\tLucas Henrique Santos Polidorio\tlucas.polidorio@edu.mt.gov.br",
+    "330007\t240002\t3\tConsiderações sobre o autor: legal",
+    "Considerações sobre o livro: ok\tLucas Henrique Santos Polidorio\tlucas.polidorio@edu.mt.gov.br",
+    "330008\t240001\t3\tConsiderações sobre o autor: Muito interessante suas falas.",
+    "Considerações sobre o livro: Essencial ao conhecimento.\tMailson Costa de Queiroz\tmailson.queiroz@sou.ufac.br",
+    "330009\t240001\t3\tConsiderações sobre o autor: Trouxe uma nova ideia.",
+    "Considerações sobre o livro: Todos seus conceitos são de ciber.\tMailson Costa de Queiroz\tmailson.queiroz@sou.ufac.br",
+    "330010\t240001\t3\tConsiderações sobre o autor: O meu autor que já li, tem ideias muito boas",
+    "Considerações sobre o livro: Todos os seus conceitos envolvem pare líquida.\tMailson Costa de Queiroz\tmailson.queiroz@sou.ufac.br"
+  ],
+  "stdout": "id\tstudentId\tmoment\tresponseText\tstudentName\tstudentEmail\n330001\t240002\t1\t{\"palavras\":[\"luta\",\"amor\",\"saber\"],\"mentiRealizado\":true}\tLucas Henrique Santos Polidorio\tlucas.polidorio@edu.mt.gov.br\n330002\t240002\t2\t{\"pergunta1\":\"hahaha\",\"pergunta2\":\"heheheh\",\"pergunta3\":\"heheheh\",\"pergunta4\":\"hehehehe\"}\tLucas Henrique Santos Polidorio\tlucas.polidorio@edu.mt.gov.br\n330003\t240001\t1\t{\"palavras\":[\"Bom\",\"variável\",\"adaptável\"],\"mentiRealizado\":true}\tMailson Costa de Queiroz\tmailson.queiroz@sou.ufac.br\n330004\t240002\t3\tConsiderações sobre o autor: ok\n\nConsiderações sobre o livro: ok\tLucas Henrique Santos Polidorio\tlucas.polidorio@edu.mt.gov.br\n330005\t240002\t3\tConsiderações sobre o autor: otimo\n\nConsiderações sobre o livro: lega´l\tLucas Henrique Santos Polidorio\tlucas.polidorio@edu.mt.gov.br\n330006\t240001\t2\t{\"pergunta1\":\"Aliada\",\"pergunta2\":\"Controlo\",\"pergunta3\":\"Aproxima\",\"pergunta4\":\"Sim, muita.\"}\tMailson Costa de Queiroz\tmailson.queiroz@sou.ufac.br\n330007\t240002\t3\tConsiderações sobre o autor: legal\n\nConsiderações sobre o livro: ok\tLucas Henrique Santos Polidorio\tlucas.polidorio@edu.mt.gov.br\n330008\t240001\t3\tConsiderações sobre o autor: Muito interessante suas falas.\n\nConsiderações sobre o livro: Essencial ao conhecimento.\tMailson Costa de Queiroz\tmailson.queiroz@sou.ufac.br\n330009\t240001\t3\tConsiderações sobre o autor: Trouxe uma nova ideia.\n\nConsiderações sobre o livro: Todos seus conceitos são de ciber.\tMailson Costa de Queiroz\tmailson.queiroz@sou.ufac.br\n330010\t240001\t3\tConsiderações sobre o autor: O meu autor que já li, tem ideias muito boas\n\nConsiderações sobre o livro: Todos os seus conceitos envolvem pare líquida.\tMailson Costa de Queiroz\tmailson.queiroz@sou.ufac.br\n",
+  "stderr": "",
+  "execution_time_ms": 402
+}

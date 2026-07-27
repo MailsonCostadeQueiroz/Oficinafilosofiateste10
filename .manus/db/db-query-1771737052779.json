@@ -1,0 +1,25 @@
+{
+  "query": "SELECT id, email, name, role, openId, createdAt FROM users WHERE email = 'lh.polidorio@gmail.com'; SELECT COUNT(*) as total_users FROM users; SELECT DISTINCT role FROM users;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 4PZbLnuBxyWv2aW.root --database bqgtFsXLH77kVoCKmREdQf --execute SELECT id, email, name, role, openId, createdAt FROM users WHERE email = 'lh.polidorio@gmail.com'; SELECT COUNT(*) as total_users FROM users; SELECT DISTINCT role FROM users;",
+  "rows": [
+    {
+      "id": "360129",
+      "email": "lh.polidorio@gmail.com",
+      "name": "Lucas Polidorio",
+      "role": "professor",
+      "openId": "QqUFeDJpq7uP4LDaPKm2Y6",
+      "createdAt": "2026-02-02 23:39:11"
+    }
+  ],
+  "messages": [
+    "total_users",
+    "10",
+    "role",
+    "user",
+    "admin",
+    "professor"
+  ],
+  "stdout": "id\temail\tname\trole\topenId\tcreatedAt\n360129\tlh.polidorio@gmail.com\tLucas Polidorio\tprofessor\tQqUFeDJpq7uP4LDaPKm2Y6\t2026-02-02 23:39:11\ntotal_users\n10\nrole\nuser\nadmin\nprofessor\n",
+  "stderr": "",
+  "execution_time_ms": 575
+}

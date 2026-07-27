@@ -1,0 +1,21 @@
+{
+  "query": "SELECT * FROM users WHERE email LIKE '%polidorio%' OR email LIKE '%lh.polidorio%';",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 4PZbLnuBxyWv2aW.root --database bqgtFsXLH77kVoCKmREdQf --execute SELECT * FROM users WHERE email LIKE '%polidorio%' OR email LIKE '%lh.polidorio%';",
+  "rows": [
+    {
+      "id": "360129",
+      "openId": "QqUFeDJpq7uP4LDaPKm2Y6",
+      "name": "Lucas Polidorio",
+      "email": "lh.polidorio@gmail.com",
+      "loginMethod": "google",
+      "role": "professor",
+      "createdAt": "2026-02-02 23:39:11",
+      "updatedAt": "2026-02-20 17:12:09",
+      "lastSignedIn": "2026-02-20 17:12:10"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\topenId\tname\temail\tloginMethod\trole\tcreatedAt\tupdatedAt\tlastSignedIn\n360129\tQqUFeDJpq7uP4LDaPKm2Y6\tLucas Polidorio\tlh.polidorio@gmail.com\tgoogle\tprofessor\t2026-02-02 23:39:11\t2026-02-20 17:12:09\t2026-02-20 17:12:10\n",
+  "stderr": "",
+  "execution_time_ms": 365
+}

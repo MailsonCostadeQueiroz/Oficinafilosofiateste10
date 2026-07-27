@@ -1,0 +1,70 @@
+{
+  "query": "SELECT id, email, name, role FROM users ORDER BY email;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 4PZbLnuBxyWv2aW.root --database bqgtFsXLH77kVoCKmREdQf --execute SELECT id, email, name, role FROM users ORDER BY email;",
+  "rows": [
+    {
+      "id": "1530001",
+      "email": "adrianobk@gmail.com",
+      "name": "Adriano Kurle",
+      "role": "user"
+    },
+    {
+      "id": "1590001",
+      "email": "danimassoligarcia@gmail.com",
+      "name": "Daniela Massoli Garcia",
+      "role": "user"
+    },
+    {
+      "id": "360129",
+      "email": "lh.polidorio@gmail.com",
+      "name": "Lucas Polidorio",
+      "role": "professor"
+    },
+    {
+      "id": "270005",
+      "email": "mailson.queiroz@sou.ufac.br",
+      "name": "Mailson Costa de Queiroz",
+      "role": "user"
+    },
+    {
+      "id": "1",
+      "email": "mailsonqueiroz.cm@gmail.com",
+      "name": "Mailson Queiroz",
+      "role": "admin"
+    },
+    {
+      "id": "1860001",
+      "email": "mbwork18@gmail.com",
+      "name": "Marlon Brando",
+      "role": "user"
+    },
+    {
+      "id": "1590019",
+      "email": "pedromorenocarvalho@gmail.com",
+      "name": "pedro moreno",
+      "role": "user"
+    },
+    {
+      "id": "1410001",
+      "email": "rafaelnery.filosofia@gmail.com",
+      "name": "Rafael Nery",
+      "role": "user"
+    },
+    {
+      "id": "2190001",
+      "email": "werlyn.lara@colaborador.ifmt.edu.br",
+      "name": "Werlyn de Lara do Nascimento",
+      "role": "user"
+    },
+    {
+      "id": "360241",
+      "email": "willianbarbosacaetano25@gmail.com",
+      "name": "Willian Barbosa Caetano",
+      "role": "user"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\temail\tname\trole\n1530001\tadrianobk@gmail.com\tAdriano Kurle\tuser\n1590001\tdanimassoligarcia@gmail.com\tDaniela Massoli Garcia\tuser\n360129\tlh.polidorio@gmail.com\tLucas Polidorio\tprofessor\n270005\tmailson.queiroz@sou.ufac.br\tMailson Costa de Queiroz\tuser\n1\tmailsonqueiroz.cm@gmail.com\tMailson Queiroz\tadmin\n1860001\tmbwork18@gmail.com\tMarlon Brando\tuser\n1590019\tpedromorenocarvalho@gmail.com\tpedro moreno\tuser\n1410001\trafaelnery.filosofia@gmail.com\tRafael Nery\tuser\n2190001\twerlyn.lara@colaborador.ifmt.edu.br\tWerlyn de Lara do Nascimento\tuser\n360241\twillianbarbosacaetano25@gmail.com\tWillian Barbosa Caetano\tuser\n",
+  "stderr": "",
+  "execution_time_ms": 344
+}

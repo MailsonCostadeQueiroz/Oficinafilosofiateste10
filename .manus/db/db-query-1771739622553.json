@@ -1,0 +1,9 @@
+{
+  "query": "DELETE FROM studentResponses; DELETE FROM mentalMaps; DELETE FROM studentVideos; DELETE FROM studentProgress; DELETE FROM evaluations; DELETE FROM students;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 4PZbLnuBxyWv2aW.root --database bqgtFsXLH77kVoCKmREdQf --execute DELETE FROM studentResponses; DELETE FROM mentalMaps; DELETE FROM studentVideos; DELETE FROM studentProgress; DELETE FROM evaluations; DELETE FROM students;",
+  "rows": [],
+  "messages": [],
+  "stdout": "",
+  "stderr": "",
+  "execution_time_ms": 684
+}

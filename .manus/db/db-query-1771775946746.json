@@ -1,0 +1,18 @@
+{
+  "query": "SELECT email, role FROM users ORDER BY email;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 4PZbLnuBxyWv2aW.root --database bqgtFsXLH77kVoCKmREdQf --execute SELECT email, role FROM users ORDER BY email;",
+  "rows": [
+    {
+      "email": "lh.polidorio@gmail.com",
+      "role": "admin"
+    },
+    {
+      "email": "mailsonqueiroz.cm@gmail.com",
+      "role": "admin"
+    }
+  ],
+  "messages": [],
+  "stdout": "email\trole\nlh.polidorio@gmail.com\tadmin\nmailsonqueiroz.cm@gmail.com\tadmin\n",
+  "stderr": "",
+  "execution_time_ms": 354
+}

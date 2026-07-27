@@ -1,0 +1,1 @@
+ALTER TABLE `studentResponses` MODIFY COLUMN `moment` enum('1','2','3','3a','3b','3c','4') NOT NULL;

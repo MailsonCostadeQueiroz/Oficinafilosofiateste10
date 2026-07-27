@@ -1,0 +1,17 @@
+{
+  "query": "SELECT u.id, u.email, u.name, u.role, p.id as professor_id FROM users u LEFT JOIN professors p ON u.id = p.userId WHERE u.email = 'lh.polidorio@gmail.com';",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 4PZbLnuBxyWv2aW.root --database bqgtFsXLH77kVoCKmREdQf --execute SELECT u.id, u.email, u.name, u.role, p.id as professor_id FROM users u LEFT JOIN professors p ON u.id = p.userId WHERE u.email = 'lh.polidorio@gmail.com';",
+  "rows": [
+    {
+      "id": "360129",
+      "email": "lh.polidorio@gmail.com",
+      "name": "Lucas Polidorio",
+      "role": "professor",
+      "professor_id": "1"
+    }
+  ],
+  "messages": [],
+  "stdout": "id\temail\tname\trole\tprofessor_id\n360129\tlh.polidorio@gmail.com\tLucas Polidorio\tprofessor\t1\n",
+  "stderr": "",
+  "execution_time_ms": 360
+}

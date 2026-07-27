@@ -1,0 +1,31 @@
+{
+  "query": "SELECT COUNT(*) as total FROM students; SELECT id, studentName, studentEmail FROM students LIMIT 5;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway03.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 4PZbLnuBxyWv2aW.root --database bqgtFsXLH77kVoCKmREdQf --execute SELECT COUNT(*) as total FROM students; SELECT id, studentName, studentEmail FROM students LIMIT 5;",
+  "rows": [
+    {
+      "total": "10"
+    },
+    {
+      "total": "id\tstudentName\tstudentEmail"
+    },
+    {
+      "total": "1\tMailson Queiroz\tmailsonqueiroz.cm@gmail.com"
+    },
+    {
+      "total": "3\tMailson Costa de Queiroz\tmailson.queiroz@sou.ufac.br"
+    },
+    {
+      "total": "4\tWillian Barbosa Caetano\twillianbarbosacaetano25@gmail.com"
+    },
+    {
+      "total": "30001\tRafael Nery\trafaelnery.filosofia@gmail.com"
+    },
+    {
+      "total": "60001\tAdriano Kurle\tadrianobk@gmail.com"
+    }
+  ],
+  "messages": [],
+  "stdout": "total\n10\nid\tstudentName\tstudentEmail\n1\tMailson Queiroz\tmailsonqueiroz.cm@gmail.com\n3\tMailson Costa de Queiroz\tmailson.queiroz@sou.ufac.br\n4\tWillian Barbosa Caetano\twillianbarbosacaetano25@gmail.com\n30001\tRafael Nery\trafaelnery.filosofia@gmail.com\n60001\tAdriano Kurle\tadrianobk@gmail.com\n",
+  "stderr": "",
+  "execution_time_ms": 408
+}
